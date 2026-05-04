@@ -1,0 +1,20 @@
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP dependencies
+vendor/
+composer.lock
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
